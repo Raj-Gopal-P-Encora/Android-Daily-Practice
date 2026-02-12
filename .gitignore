@@ -1,0 +1,18 @@
+# Gradle files
+.gradle/
+build/
+*/build/
+
+# Local configuration
+local.properties
+
+# Gradle wrapper binary (IMPORTANT)
+**/gradle/wrapper/gradle-*-bin.zip
+
+# IDE
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
